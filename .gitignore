@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 outputs/
+*.md
 .DS_Store
 /image.png
 /image-1.png
