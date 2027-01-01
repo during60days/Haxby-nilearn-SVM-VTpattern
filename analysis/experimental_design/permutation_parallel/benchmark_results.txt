@@ -1,0 +1,7 @@
+serial_seconds=158.930809000507
+parallel_seconds=134.0113259172067
+speedup=1.1859505747946688
+identical_labels=True
+identical_scores=True
+reproducible_labels=True
+benchmark_count=100

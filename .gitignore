@@ -6,3 +6,5 @@ outputs/
 .DS_Store
 /image.png
 /image-1.png
+
+!reports/**
